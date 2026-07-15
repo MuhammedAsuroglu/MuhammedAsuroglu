@@ -24,4 +24,4 @@ I am a Software Engineer dedicated to mastering the underlying mechanics of syst
 * 👔 **LinkedIn:** [Muhammed Aşuroğlu](https://www.linkedin.com/in/muhammed-a%C5%9Furo%C4%9Flu-4439902a4/)
 * 📸 **Instagram:** [@asuroglumuhammed](https://www.instagram.com/asuroglumuhammed/)
 
-*"Access to information and proper time management are the foundation of any competitive advantage."
+* "Access to information and proper time management are the foundation of any competitive advantage."
